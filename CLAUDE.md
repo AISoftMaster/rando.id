@@ -50,4 +50,4 @@ Conventions for working on Rando. Loaded automatically by Claude Code into every
 
 - **File follow-ups instead of widening scope.** Half-finished implementations are worse than a fresh ticket.
 - **Edit existing files over creating new ones.** New file = explicit reason. New doc file = explicit user request.
-- **Commit messages follow `feat(scope):` / `fix(scope):` / `chore(scope):` / `test(scope):` / `docs(scope):` / `ci(scope):` style** with a one-line subject and optional body. Include `Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>` for assisted work.
+- **Commit messages follow `feat(scope):` / `fix(scope):` / `chore(scope):` / `test(scope):` / `docs(scope):` / `ci(scope):` style** with a one-line subject and optional body. Use `git commit --signoff` for DCO compliance.
